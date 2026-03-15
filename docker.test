@@ -1,0 +1,79 @@
+Docker network
+Docker network is a system that allows containers to communicate with each other and with the outside world (internet or host machine).
+
+Why are docker networking commands used??
+Docker networking commands are used to create, manage, connect, and inspect networks for containers.
+
+docker network ls
+This means list all Docker networks available on your system. It will show-:
+Docker networks,Also Check which network exists,which driver is used,Identify network ID.
+
+
+Docker network inspect
+inspect means see detailed information.shows full details of a specific Docker network.such as-:
+Network configuration
+IP range
+Gateway
+Subnet
+Containers connected
+Network driver
+docker network inspect
+Network_name
+
+
+Docker network create name_network
+What happens after running this command?
+•Docker creates a new network.
+•The network will have its own IP range (subnet).
+•Containers can join this network
+•Containers inside the same network can communicate using container names.
+docker network connect mynetwork web
+After running this command:-
+°The web container joins my network.
+°Docker automatically assigns an IP address from that network.
+°The container can now communicate with other containers inside my network.
+
+
+
+
+docker network disconnect mynetwork web
+After running this command:-
+1.The web container leaves my network.
+2.The IP address assigned from that network is removed.
+3.The container cannot communicate with containers that network anymore.
+
+
+
+docker network rm NETWORK_NAME
+What happens after running this command?
+1.Docker deletes the network.The network will no longer appear in docker network ls.
+2.Containers cannot connect to that network anymore.
+
+
+Difference between prune and prune-f
+Prune-:When you run a prune command without -f, Docker asks for confirmation before deleting anything.
+Prune -f-:The -f means force.Docker does NOT ask for confirmation,It immediately deletes unused networks.docker network create-ipam
+In Docker, IPAM means IP Address Management. It allows you to control how IP addresses are assigned to containers inside a Docker network.
+Syntax:-
+docker network create 
+--subnet <subnet-range> 
+--gateway <gateway-ip> 
+NETWORK_NAME
+
+
+
+docker network connect
+--ip <IP_ADDRESS> <NETWORK_NAME> <CONTAINER_ID>
+What Happens Internally-:
+1.Docker finds the container 
+2.It connects it to the network .
+3.The container receives the IP .
+4.The container now belongs to two networks .
+
+
+
+
+docker network disconnect [OPTIONS] NETWORK CONTAINER
+docker network disconnect =removes a container from a Docker network.
+
+
