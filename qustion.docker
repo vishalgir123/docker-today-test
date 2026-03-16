@@ -1,0 +1,39 @@
+ What is Docker Network? *
+How many types of network drivers are available in Docker? Name them.
+*
+Which network driver is used by default in Docker?
+*
+Explain the working or specifications of the Bridge network driver.
+*
+Write the command to create a Docker network.
+*
+Write the command to create a network using a specific driver.
+*
+Which command is used to verify whether a Docker network is created or not?
+*
+Write the command to connect a container to a Docker network.
+*
+How can you verify whether a network is attached to a container?
+*
+How can you verify that communication between containers in the same network is working?
+*
+Write the command to disconnect a container from a network.
+*
+Write the command to remove a Docker network.
+*
+What is IPAM in Docker networking?
+*
+Write the command to create a Docker network using a custom subnet and gateway.
+*
+How can you assign a specific IP address to a container while running it?
+*
+How can you verify from the IP address that a container is reachable on the network?
+*
+What is the difference between Bridge network and Host network in Docker?
+*
+What is the purpose of the None network driver?
+*
+Which command is used to inspect the details of a Docker network?
+*
+Why is Docker networking important in containerized applications?
+*
